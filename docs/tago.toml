@@ -1,0 +1,10 @@
+title       = "quora"
+baseURL     = "https://quora-cli.tamnd.com/"
+description = "Read public Quora Q&A data"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/quora-cli"
